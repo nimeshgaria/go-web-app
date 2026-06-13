@@ -1,0 +1,15 @@
+=> ERROR [base 4/6] RUN go mod download                                                                                                               0.3s
+------
+ > [base 4/6] RUN go mod download:
+0.240 go: go.mod requires go >= 1.22.5 (running go 1.21.13; GOTOOLCHAIN=local)
+
+
+Issue : dockerfile was using 1.21 
+Sol : updated it to 1.22.5 and solved
+
+
+
+Made steps
+containerised using docker -> k8s -> deployment, ingress, svc -> 
+prequirestes for EKS 
+eks (installed kubectl, eksctl, aws cli ) 
